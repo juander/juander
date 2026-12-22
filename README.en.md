@@ -37,7 +37,7 @@ Before choosing a solution, I try to understand the problem, find where the flow
 ## AI and agents
 
 - **In use:** an MCP server in Python with 32 tools that lets me track my expenses by talking to an assistant.
-- **Open source:** ten [merged pull requests in ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Ajuander), a multi-agent security testing platform. I contribute to the web interface.
+- **Open source:** I contribute to [ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Ajuander), a multi-agent security testing platform. My pull requests are public.
 - **Day to day:** agents with separate roles for research, implementation and review, with human approval before any external action.
 - **Studying:** Evals, to measure whether an agent actually got better.
 

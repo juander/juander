@@ -37,7 +37,7 @@ Antes de escolher uma solução, procuro entender o problema, achar onde o fluxo
 ## IA e agentes
 
 - **Em uso:** um servidor MCP em Python com 32 ferramentas, que me deixa controlar meus gastos conversando com um assistente.
-- **Código aberto:** dez [pull requests aceitos no ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Ajuander), plataforma de testes de segurança com vários agentes. Contribuo na interface web.
+- **Código aberto:** contribuo com o [ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Ajuander), plataforma de testes de segurança com vários agentes. Os meus pull requests são públicos.
 - **No dia a dia:** agentes com papéis separados para pesquisar, implementar e revisar, com aprovação humana antes de qualquer ação externa.
 - **Em estudo:** Evals para medir se um agente melhorou de verdade.
 
