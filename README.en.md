@@ -1,65 +1,53 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=140&section=header&text=Juan%20H.%20Paes&fontSize=42&fontColor=ffffff&fontAlignY=40" alt="Juan H. Paes">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nome-escuro.svg">
+  <img src="assets/nome-claro.svg" alt="Juan Paes" width="100%">
+</picture>
 
-<p align="center">
-  <strong>Back-End Engineer · Tech Lead</strong><br>
-  Software architecture, microservices and AI systems in production.
-</p>
+**Software engineer.** PHP and TypeScript, architecture, modernizing legacy systems and building systems that use AI.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1500&center=true&vCenter=true&width=560&lines=Software+architecture;Microservices+and+distributed+systems;AI+systems+in+production" alt="typing">
-</p>
+[Portfolio (in Portuguese)](https://juanpaes.pages.dev) | [LinkedIn](https://www.linkedin.com/in/juan-henrique-0588a0325) | [Email](mailto:juan.henrique.paes@gmail.com) | [Português](README.md)
 
-<p align="center">🇺🇸 English · <a href="README.md">🇧🇷 Português</a></p>
+## Process comes before technology
 
----
+Before choosing a solution, I try to understand the problem, find where the flow gets stuck, learn the business rules and work out what cannot change. Improving anything outside the bottleneck does not change the result, no matter how new the tool is.
 
-## About
+## Current work
 
-I'm a **Tech Lead** at a UFPE software lab, where I define the architecture and system design (scalability, service integration, security) and the team's development standards. I'm also a **back-end engineer** at a software company, moving legacy systems to microservices and integrating AI with resilience.
+**Tech Lead at a UFPE software lab**
+- I lead the design and development of a service for a public-sector educational institution: a modular NestJS backend, a React frontend and a Moodle plugin in PHP.
+- I designed the integration between Moodle and the backend with signed webhooks, idempotent processing and event reconciliation.
+- I define the architecture, the team standards and the infrastructure with Docker, Kubernetes and Nginx. Decisions are recorded in ADRs.
 
-I like simple, robust, observable solutions. I'm pursuing a degree in Information Systems at UFPE.
+**Back-end engineer at a software company**
+- I migrate a PHP monolith piece by piece with the Strangler Fig pattern, without interrupting production.
+- I integrated AI features through LLM APIs with the Saga pattern: if the provider goes down, the steps are compensated and the system keeps working.
+- I set up a K3s cluster with ingress and monitoring, and decoupled critical modules into services that scale with HPA.
+- I restructured directories with over 1 million files, reducing slow first reads on Ext4 and improving rsync backups.
 
-## What I do
+## Projects
 
-- **AI systems:** LLM API integration with the Saga pattern, handling provider failures and timeouts.
-- **Architecture and system design:** microservices, event-driven async communication, incremental monolith migration.
-- **RESTful APIs** in PHP, Node.js/TypeScript and Nest.js.
-- **Infrastructure:** Kubernetes (K3s), Linux, Nginx, OpenStack, observability.
-- **Technical leadership:** coding standards, Git, code review and Scrum workflow.
+| Project | What it is |
+|---|---|
+| [FitCore](https://github.com/juander/user-service) | Gym management in microservices with RabbitMQ events. I wrote the user, training, finance, analytics and AI services. Academic, team project. |
+| Voting over [TCP](https://github.com/yLukas077/tcp-vote), [UDP](https://github.com/juander/udp-vote) and [RabbitMQ](https://github.com/yLukas077/rabbit-net) | The same problem over three protocols, in Go, to compare what each choice costs. Academic, two-person project. |
+| [CInbora Transparecer](https://github.com/juander/cinbora-impactar-transparencia) | API for an NGO transparency portal, a partnership between CIn-UFPE and Recife City Hall. I was a developer and the Product Owner. |
+| [Redis Applications](https://github.com/juander/redis-applications) | Ranking, chat and locking in Python, to understand when Redis is the right answer. |
+| [MedicalSoft](https://github.com/juander/medicalsoft) | Desktop clinic management in C++ with Qt. Academic, two-person project. |
 
-## Cases
+## AI and agents
 
-**🤖 AI in production**
-Integrated AI features through LLM APIs. Instead of relying on distributed transactions, I used the **Saga pattern** to coordinate compensable steps, with failure and timeout handling, keeping the system working even when the provider is down.
+- **In use:** an MCP server in Python with 32 tools that lets me track my expenses by talking to an assistant.
+- **Open source:** ten [merged pull requests in ARTEX](https://github.com/BaaRai/ARTEX/pulls?q=is%3Apr+author%3Ajuander), a multi-agent security testing platform. I contribute to the web interface.
+- **Day to day:** agents with separate roles for research, implementation and review, with human approval before any external action.
+- **Studying:** Evals, to measure whether an agent actually got better.
 
-**🏗️ Monolith → microservices**
-Set up a **K3s** cluster with ingress and CPU, RAM and I/O monitoring, and decoupled critical modules into microservices with **HPA**. Region by region, I migrate the legacy system with **Strangler Fig**, without interrupting production or betting on a full rewrite. I also restructured directories with over 1 million files, fixing Ext4 cold-lookup bottlenecks and optimizing rsync backups.
+## Technologies
 
-**🧭 Technical leadership**
-Architecture with React, Nest.js, Oracle and Nginx (SPA + reverse proxy), coding and versioning standards, Moodle plugins, and hands-on work in requirements and business rules.
+- **At work:** PHP, TypeScript, NestJS, React, Python, Shell, Oracle, MariaDB, Docker, Kubernetes, Nginx, Linux and OpenStack.
+- **In projects:** Kotlin with Spring Boot, FastAPI, Laravel, Fastify, Go, C++ with Qt, RabbitMQ, Redis, PostgreSQL, MongoDB, Prometheus and Grafana.
 
-**🏋️ [FitCore](https://github.com/orgs/fitcore-org/repositories) (academic)**
-Gym management platform in microservices with RabbitMQ, API Gateway, Eureka, JWT, AI services (sentiment analysis and time-series financial forecasting) and observability with Prometheus and Grafana.
+## Education
 
-**🌐 [CInbora Transparecer](https://cinboraimpactar.cin.ufpe.br/cinboratransparecer)**
-RESTful API in Node.js/TypeScript for an NGO transparency portal (UFPE and Recife City Hall partnership), with JWT, S3, Jest tests and GitHub Actions CI. Also acted as Product Owner.
+BSc in Information Systems at the UFPE Center for Informatics, since 2024. I was a teaching assistant for Discrete Mathematics.
 
-## Stack
-
-[![Stack](https://skillicons.dev/icons?i=php,laravel,ts,nestjs,kubernetes,linux,nginx,oracle,git)](https://skillicons.dev)
-
-Also: Python, Java/Kotlin, Go, RabbitMQ, Redis, PostgreSQL, MariaDB, Docker, Prometheus, Grafana.
-
-<p align="center">
-  <img src="github-metrics.svg" alt="Contributions">
-</p>
-
-## Now
-
-Going deeper into software architecture, distributed systems, observability and applied AI.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/juan-henrique-0588a0325) · [Email](mailto:juan.henrique.paes@gmail.com)
+<img src="github-metrics.svg" alt="Contribution calendar for the past year">
